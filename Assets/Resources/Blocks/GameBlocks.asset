@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6bb3c020ba07904f93cf9126147e068, type: 3}
+  m_Name: GameBlocks
+  m_EditorClassIdentifier: 
+  scope: '@Inkyaker/Blocks'
+  blockDefinitions:
+  - {fileID: 11400000, guid: 30d8ad91ce72f6e418afd55e6fd62251, type: 2}
+  - {fileID: 11400000, guid: eab7a5fa0adc2e946bdb33cf3264ef27, type: 2}
+  - {fileID: 11400000, guid: d3b48203bcfecfc4581867fd11643737, type: 2}
+  - {fileID: 11400000, guid: b1b70c9d33586784da95ed2796f1129b, type: 2}
+  - {fileID: 11400000, guid: 30831d176aa6c9343800aeadf0b48758, type: 2}
+  - {fileID: 11400000, guid: 10888f5a4b86f55428a0648e440cfbc9, type: 2}
+  - {fileID: 11400000, guid: fd2378ca0cfe6224493ccee0b28590da, type: 2}
+  - {fileID: 11400000, guid: 8676036fe73cee843a6f1c5bf45db0b1, type: 2}
+  - {fileID: 11400000, guid: 2cc5a19926d8ee04d8a18249838fc080, type: 2}
+  - {fileID: 11400000, guid: de791fce3e6b0bd49ab2589f56806545, type: 2}
